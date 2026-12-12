@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "l0rdan0s"
+    "username": "l0rdan0s",
+    "email": "muktadir.hafiz@gmail.com"
   },
   "records": {
     "CNAME": "epoch-engine.onrender.com"
